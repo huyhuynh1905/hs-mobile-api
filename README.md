@@ -16,11 +16,17 @@ HSMobileAPI giúp lập trình viên và QA theo dõi request và response từ 
 
 ## Tải xuống và cài đặt
 
-1. Mở mục **Releases** trên trang GitHub này.
-2. Chọn bản phát hành mới nhất và tải tệp **HSMobileAPI.dmg** trong phần **Assets**.
-3. Mở tệp `.dmg`, kéo **HSMobileAPI** vào thư mục **Applications**.
-4. Mở **HSMobileAPI** từ **Applications**.
-5. Cài [mitmproxy](https://docs.mitmproxy.org/stable/overview/installation/), sau đó chọn đường dẫn đến `mitmdump` trong **Setup**.
+| Phiên bản | Hệ điều hành | Tải xuống |
+| --- | --- | --- |
+| HSMobileAPI v1.0.1 | macOS 14 Sonoma trở lên | [Tải HSMobileAPI_v101.dmg](https://github.com/huyhuynh1905/hs-mobile-api/releases/download/v1.0.1/HSMobileAPI_v101.dmg) |
+
+[Xem ghi chú phát hành v1.0.1](https://github.com/huyhuynh1905/hs-mobile-api/releases/tag/v1.0.1)
+
+1. Tải và mở tệp `HSMobileAPI_v101.dmg`.
+2. Kéo **HSMobileAPI** vào thư mục **Applications**.
+3. Mở **HSMobileAPI** từ **Applications**.
+4. Nếu máy chưa có `mitmdump`, cài [mitmproxy](https://docs.mitmproxy.org/stable/overview/installation/). Trong HSMobileAPI, mở **Setup** và chọn đường dẫn đến `mitmdump` để chạy proxy.
+
 
 ## Bắt đầu sử dụng
 
